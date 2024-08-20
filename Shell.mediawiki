@@ -1,0 +1,21 @@
+Tool was hilf mit unsere Computer zu kommunizieren.
+für Windows Power Shell
+manche befelle funktionieren nicht für windows,besser bei google abchecken
+
+
+
+"ls" steht für Liste , von alle Ordner in unsere PC
+"cd" für change directory und dann gewünshte ordner
+"mk" für make an ordner
+"touch" erstelle ein text datei .   .txt
+"rm" for remove,es lösht permanent den file wo augewählt würde
+"mv" for move, vershiebt alle typ auf daten,orner in gewünshte platzt
+"ps" wie viel programmen läufen momentan auf pc
+"kill" kann man prozesse beenden
+"vi" editor 
+
+
+
+
+
+
