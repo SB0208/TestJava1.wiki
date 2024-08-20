@@ -10,13 +10,13 @@
 *"ls" steht für Liste , von alle Ordner in unsere PC
 *"cd" für change directory und dann gewünshte ordner
 *"mk" für make an ordner
-*"touch" erstelle ein text datei .   .txt
+*"touch" erstelle ein text datei .   .txt für windows "echo"
 *"rm" for remove,es lösht permanent den file wo augewählt würde
 *"mv" for move, vershiebt alle typ auf daten,orner in gewünshte platzt
 *"ps" wie viel programmen läufen momentan auf pc
 *"kill" kann man prozesse beenden
 *"vi" editor 
-*"nano" für erstellen auch
+*"nano" für erstellen auch für windows "notepad" und dann name.txt
 
 
 
