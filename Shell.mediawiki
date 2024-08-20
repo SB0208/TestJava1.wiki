@@ -1,6 +1,9 @@
-Tool was hilf mit unsere Computer zu kommunizieren.
-für Windows Power Shell
-manche befelle funktionieren nicht für windows,besser bei google abchecken
+!!!Tool was hilf mit unsere Computer zu kommunizieren!!!
+*für Windows Power Shell
+*manche befelle funktionieren nicht für windows,besser bei google abchecken
+
+*wenn man ip adresse und passwort hat,kann mann von powershell sich einlogen bei andere server einlogen und navigieren von zu hause z.b
+
 
 
 
