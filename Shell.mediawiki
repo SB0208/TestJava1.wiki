@@ -16,6 +16,7 @@
 *"ps" wie viel programmen läufen momentan auf pc
 *"kill" kann man prozesse beenden
 *"vi" editor 
+*"nano" für erstellen auch
 
 
 
