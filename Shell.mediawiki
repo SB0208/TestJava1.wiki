@@ -19,6 +19,11 @@
 *"nano" für erstellen auch für windows "notepad" und dann name.txt
 
 
+GIT hub Terminal benutzs commande für luinux
+zum änderund VIM
+zum speichern in VIM erts esq. dann enter dann :wq und dann enter,file gespeichert
+
+
 
 
 
